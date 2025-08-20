@@ -1,0 +1,9 @@
+CREATE TABLE IF NOT EXISTS topico (
+    id BIGINT NOT NULL AUTO_INCREMENT PRIMARY KEY,
+    titulo VARCHAR(150) NOT NULL,
+    mensaje TEXT NOT NULL,
+    fecha_de_creacion DATETIME NOT NULL,
+    status VARCHAR(15) NOT NULL,
+    autor_id BIGINT NOT NULL,
+    curso_id BIGINT NOT NULL
+);
